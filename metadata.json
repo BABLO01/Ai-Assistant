@@ -1,0 +1,8 @@
+{
+  "name": "BABLO AI Assistant",
+  "description": "Your friendly, bilingual AI assistant with lifelike avatar interactions, powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
